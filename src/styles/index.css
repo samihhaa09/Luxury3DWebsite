@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+@import './animations.css';
+
+@theme {
+  --color-terracotta-deep: #8e3e2a;
+  --color-terracotta: #b5573d;
+  --color-terracotta-warm: #c96e50;
+  --color-peach-glow: #f3b391;
+  --color-peach-soft: #fad6c0;
+  --color-apricot-mist: #fce8db;
+  --color-travertine: #efe2d5;
+  --color-linen: #f8efe8;
+  --color-espresso: #261914;
+  --color-walnut: #4a3024;
+  --color-brass: #c89d66;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-linen);
+    color: var(--color-espresso);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+    margin: 0;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-linen);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(181, 87, 61, 0.35);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(181, 87, 61, 0.6);
+  }
+}
+
+.glass-panel {
+  background: linear-gradient(
+    135deg,
+    rgba(248, 239, 232, 0.78) 0%,
+    rgba(250, 214, 192, 0.45) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(181, 87, 61, 0.16);
+  box-shadow: 0 24px 60px -20px rgba(38, 25, 20, 0.14);
+}
+
+.glass-panel-dark {
+  background: linear-gradient(
+    145deg,
+    rgba(38, 25, 20, 0.84) 0%,
+    rgba(74, 48, 36, 0.72) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(243, 179, 145, 0.2);
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
